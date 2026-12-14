@@ -1,0 +1,21 @@
+src/pipecat/transports/daily/transport.py
+  s_d9a431be9d5c02::t_93b97714daf6ee 572-576,1094-1096,1118-1122,1144-1146,1628,1650,1662,1688,1700,1712
+tests/test_daily_transport.py
+  s_d9a431be9d5c02::t_c3ca01e19693e3 394-438
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dcbae8c95a78586c0143c7560b298cc9b09f48c5",
+  "prompts": {},
+  "sessions": {
+    "s_d9a431be9d5c02": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d5214d22-3ced-4417-96e7-cc9df86d47b7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "edgar_git <48213850+EdgarMM19@users.noreply.github.com>"
+    }
+  }
+}
